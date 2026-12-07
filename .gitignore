@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.devvit/
+.env
+.env.*
+*.log
+*.mp4
+.DS_Store
+Thumbs.db
